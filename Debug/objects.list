@@ -1,0 +1,8 @@
+"./Src/FreeRTOS/Source/list.o"
+"./Src/FreeRTOS/Source/queue.o"
+"./Src/FreeRTOS/Source/tasks.o"
+"./Src/FreeRTOS/Source/portable/GCC/ARM_CM0/port.o"
+"./Src/FreeRTOS/Source/portable/MemManag/heap_2.o"
+"./Src/main.o"
+"./Src/syscalls.o"
+"./Startup/startup_stm32g071rbtx.o"

@@ -1,0 +1,6 @@
+../Src/FreeRTOS/Source/portable/MemManag/heap_2.c:153:8:pvPortMalloc	48	static
+../Src/FreeRTOS/Source/portable/MemManag/heap_2.c:263:6:vPortFree	32	static,ignoring_inline_asm
+../Src/FreeRTOS/Source/portable/MemManag/heap_2.c:308:8:xPortGetFreeHeapSize	8	static
+../Src/FreeRTOS/Source/portable/MemManag/heap_2.c:314:6:vPortInitialiseBlocks	8	static
+../Src/FreeRTOS/Source/portable/MemManag/heap_2.c:320:8:pvPortCalloc	24	static
+../Src/FreeRTOS/Source/portable/MemManag/heap_2.c:339:13:prvHeapInit	16	static

@@ -1,0 +1,11 @@
+../Src/main.c:21:6:vApplicationGetIdleTaskMemory	1
+../Src/main.c:30:6:vApplicationStackOverflowHook	1
+../Src/main.c:40:6:uart2_init	1
+../Src/main.c:63:5:__io_putchar	2
+../Src/main.c:73:6:dac_init	1
+../Src/main.c:88:6:DAC1_Write	3
+../Src/main.c:98:6:adc_init	5
+../Src/main.c:125:10:adc_read	3
+../Src/main.c:134:10:adc_read_avg	2
+../Src/main.c:145:6:dac_adc_task	2
+../Src/main.c:177:5:main	1
